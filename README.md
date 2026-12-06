@@ -711,6 +711,11 @@
 
 #### 2.3 其他应用
 
+* huggingface-models-hub-mcp
+
+  * URL [McpStamp](https://www.mcpstamp.com/free-servers/huggingface-models-hub-mcp/) and [GitHub](https://github.com/theluckystrike/huggingface-models-hub-mcp)
+  * Open MCP server for searching Hugging Face models, datasets, and trending tasks directly from LLM agents.
+
 * Lumen：
 
   * 地址：https://github.com/omxyz/lumen
