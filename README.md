@@ -1312,6 +1312,12 @@
     ![](https://img.shields.io/github/stars/nowork-studio/awesome-ai-startups.svg)
   * 简介：独立开发者创建的 AI 创业产品精选列表，涵盖自筹资金、种子轮前和天使轮融资的产品。
 
+* Paper-Notes：
+  
+  * 地址：https://github.com/zhaoyang97/Paper-Notes
+    ![](https://img.shields.io/github/stars/zhaoyang97/Paper-Notes.svg)
+  * 简介：覆盖 33,000+ 篇 AI、LLM、NLP、CV 顶会论文（ACL、EMNLP、NeurIPS、ICLR、ICML、CVPR、ECCV、AAAI 等）的结构化中文与英文解读，支持按会议和跨会议分领域浏览（在线站：https://papernotes.org/）。
+
 ## Star History
 
 <a href="https://star-history.com/#AiHubCN/Awesome-Chinese-LLM&Date">
