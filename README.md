@@ -1142,6 +1142,12 @@
     ![](https://img.shields.io/github/stars/xiami2019/HalluQA.svg)
   * 简介：该项目提出了一个名为HalluQA的基准测试，用于衡量中文大型语言模型中的幻觉现象。HalluQA包含450个精心设计的对抗性问题，涵盖多个领域，并考虑了中国历史文化、风俗和社会现象。在构建HalluQA时，考虑了两种类型的幻觉：模仿性虚假和事实错误，并基于GLM-130B和ChatGPT构建对抗性样本。为了评估，设计了一种使用GPT-4进行自动评估的方法，判断模型输出是否是幻觉。
 
+* chinese-ai-engine-sources: 中文 AI 搜索引擎引用来源公开评测与月榜数据集
+  
+  * 地址：https://github.com/ZhiMaHang/chinese-ai-engine-sources
+    ![](https://img.shields.io/github/stars/ZhiMaHang/chinese-ai-engine-sources.svg)
+  * 简介：按 CC BY 4.0 协议开源的中文 AI 搜索引擎引用来源月度实测数据集，覆盖豆包、DeepSeek、Kimi、通义千问、文心一言、腾讯元宝、智谱清言、阶跃星辰、ChatGPT、Grok、Gemini、Perplexity 等 12 个 AI 引擎在固定中文题集上的外部引用域名分布与逐月快照，附零依赖 Python 精确文章 ID 匹配验证脚本（MIT）。
+
 ### 7. <a name='LLM教程'></a>LLM教程
 
 #### LLM基础知识
