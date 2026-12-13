@@ -829,6 +829,12 @@
   
   * 数据集说明：序列猴子是出门问问提供的超大规模语言模型，基于其通用的表示与推理能力，支持多轮交互，能够大幅度提高生产效率和数据处理能力，被广泛应用于问答系统、自然语言处理、机器翻译、文本摘要等领域。序列猴子数据集是用于训练序列猴子模型的数据集合，现选择部分数据集向公众开放。
 
+* China-Manufacturing-Knowledge-Base
+  
+  * 地址：https://github.com/life908/china-manufacturing-knowledge-base
+    ![](https://img.shields.io/github/stars/life908/china-manufacturing-knowledge-base.svg)
+  * 数据集说明：按国标 GB/T 4754-2017 整理的中国制造业 31 大类 51 个细分行业公开语料与结构化知识库（v0.1 草稿，CC BY 4.0 协议，包含 714 篇 Markdown 文档与 11.7MB JSONL，同步发布于 Hugging Face、Kaggle 与公开在线索引 https://zhizaofde.com/wiki/ ），覆盖中英双语术语、工艺与成本结构、出口安规标准与质检关键点，未核实数字显式保留待核标记，适合制造业垂类 RAG 检索、术语对齐与工业智能体研发评测。
+
 #### SFT数据集
 
 * RefGPT：基于RefGPT生成大量真实和定制的对话数据集
