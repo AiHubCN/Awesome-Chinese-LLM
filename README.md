@@ -711,6 +711,12 @@
 
 #### 2.3 其他应用
 
+* CleanTranscript (YouTube Transcript Toolkit & Remote MCP)：
+
+  * 地址：https://github.com/zhaolinnan12/youtube-transcript-toolkit
+    ![](https://img.shields.io/github/stars/zhaolinnan12/youtube-transcript-toolkit.svg)
+  * 简介：MIT 开源零依赖 YouTube 字幕清洗 CLI/解析库，配套免费免登录 Web 工具（https://cleantranscript.com/zh-tw/）与 Official Remote MCP 端点（https://cleantranscript.com/mcp），可将 YouTube WebVTT/SRT 自动字幕去重、去时间戳并整理为适合 ChatGPT/Claude/Obsidian 的干净段落文本。
+
 * Lumen：
 
   * 地址：https://github.com/omxyz/lumen
