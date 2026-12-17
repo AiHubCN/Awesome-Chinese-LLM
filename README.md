@@ -1057,6 +1057,12 @@
     ![](https://img.shields.io/github/stars/InternLM/lmdeploy.svg)
   * 简介：该项目支持 LLM（大语言模型）和 VL（视觉语言模型）任务在 NVIDIA 设备上量化、推理和服务。LMDeploy 支持有状态的推理，可以缓存对话，记住历史。它实现了 Persistent Batch(即 Continuous Batch)，Blocked K/V Cache，动态拆分和融合，张量并行，高效的计算 kernel等重要特性。推理性能是 vLLM 的 1.8 倍以上。其 4bit 量化模型推理性能达 FP16 的 2.4 倍以上。
 
+* ai-panel：
+  
+  * 地址：https://github.com/ai-dashboad/ai-panel
+    ![](https://img.shields.io/github/stars/ai-dashboad/ai-panel.svg)
+  * 简介：开源自托管 AI API 网关 / Token 中转站系统（Go + React，MIT 协议）。一个入口兼容 OpenAI 与 Anthropic 接口并支持跨协议转换，多上游密钥池自动故障转移，按模型/分组/客户倍率计费、预付余额冻结结算，RPM/TPM 限流，Docker 一键部署。可放在 vLLM、Ollama 等推理服务前面统一对外分发 key 与计量。
+
 ### 6. <a name='LLM评测'></a>LLM评测
 
 * FlagEval （天秤）大模型评测体系及开放平台
