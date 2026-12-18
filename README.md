@@ -358,6 +358,12 @@
     ![](https://img.shields.io/github/stars/MiniMax-AI/MiniMax-01.svg)
   * 简介：MiniMax-VL-01 是 MiniMax 推出的多模态视觉语言模型，基于 MiniMax-Text-01 构建，采用 "ViT-MLP-LLM" 架构，结合 3.03 亿参数的 Vision Transformer（ViT）进行视觉编码。支持动态分辨率机制，输入图像分辨率范围从 336×336 到 2016×2016，适用于细粒度图文理解任务。在多模态评测排行榜上取得了领先水平的表现，展现了在复杂多模态任务上的优势。
 
+* Rush-Omni-2B
+
+  * 地址：https://github.com/Shiyao-Huang/rush
+    ![](https://img.shields.io/github/stars/Shiyao-Huang/rush.svg)
+  * 简介：100% Apache-2.0 协议的端侧全双工音视文（Audio+Vision+Text）2B 多模态大模型，支持在 Apple Silicon MLX 上以 175ms 首音延迟（TTFA）完全离线运行，内置 Fast-Head v10.2 声学打断检测，保持纯文本与视觉权重零遗忘（`PT_diff == 0.0`），全量评测 OBQA-455 达 60.88%、VAB-765 达 47.55%。模型权重：https://huggingface.co/collections/swmt/rush-6b0ba4b69a8f4ab29e8cf9d5
+
 ### 2. <a name='应用'></a>应用
 
 #### 2.1 垂直领域微调
