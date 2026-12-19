@@ -1083,6 +1083,12 @@
     ![](https://img.shields.io/github/stars/CLUEbenchmark/SuperCLUElyb.svg)
   * 简介：中文通用大模型匿名对战评价基准，这是一个中文通用大模型对战评价基准，它以众包的方式提供匿名、随机的对战。他们发布了初步的结果和基于Elo评级系统的排行榜。
 
+* XChips: 端侧 AI 芯片大模型推理速度与能效评测基准（覆盖 82 款端侧 SoC/NPU 与 Qwen3.5 等 15 款模型）：
+  
+  * 地址：https://github.com/Shiyao-Huang/hardware-arena
+    ![](https://img.shields.io/github/stars/Shiyao-Huang/hardware-arena.svg)
+  * 简介：开源（MIT）的端侧大模型硬件推理评测与芯片选型平台（中文在线榜：https://xchips.org/zh/ ），覆盖瑞芯微 RK3588/RK3576、爱芯元智 AX650N/AX630C、地瓜 RDK、昇腾、树莓派、Jetson 及 Apple Silicon 等 82 款端侧芯片在 15 款主流模型（含 Qwen3.5 Hybrid GatedDeltaNet、35B MoE、Gemma 4 E2B 等）上的实测与物理校准 Roofline 速度（MAPE 2.00%）、能效比与 NPU/CPU 回退矩阵。
+
 * GAOKAO-Bench:
   
   * 地址：https://github.com/OpenLMLab/GAOKAO-Bench
