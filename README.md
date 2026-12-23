@@ -711,6 +711,12 @@
 
 #### 2.3 其他应用
 
+* Health Vietnam：
+
+  * 地址：https://github.com/healthvietnam/healthvietnam.com
+    ![](https://img.shields.io/github/stars/healthvietnam/healthvietnam.com.svg)
+  * 简介：提供简体中文（`/zh/`）等 8 种语言界面、零鉴权 Remote MCP 服务（`https://healthvietnam.com/mcp`，含 12 个只读工具）、60 个浏览器本地隐私临床计算器（WHO 亚太标准 BMI/TDEE、CKD-EPI 2021 eGFR、Sampson-NIH 2020 血脂、FIB-4 等）、52 套健康测评、公开方法学中心及 5 个可安装 `SKILL.md` 技能（仅作健康科普参考，Zero-PHI）。
+
 * Lumen：
 
   * 地址：https://github.com/omxyz/lumen
