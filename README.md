@@ -795,6 +795,12 @@
     ![](https://img.shields.io/github/stars/memfreeme/memfree.svg)
   * 简介：MemFree 是一个开源的 Hybrid AI 搜索引擎，可以同时对您的个人知识库（如书签、笔记、文档等）和互联网进行搜索, 为你提供最佳答案。MemFree 支持自托管的极速无服务器向量数据库，支持自托管的极速Local Embedding and Rerank Service，支持一键部署。
 
+* Heym：
+
+  * 地址：https://github.com/heymrun/heym
+    ![](https://img.shields.io/github/stars/heymrun/heym.svg)
+  * 简介：Heym是一个可自托管的AI智能体运行与管理平台，可在可视化画布上编排智能体与确定性工作流，支持知识库检索、持久记忆、MCP工具调用、人工审批、执行追踪与效果评估，并可将工作流发布为REST接口或MCP工具。可接入兼容OpenAI接口的模型服务，也支持通过Ollama或vLLM使用本地部署的模型。源码公开，采用MIT加Commons Clause条款。
+
 ### 3. <a name='数据集'></a>数据集
 
 #### 预训练数据集
