@@ -1219,6 +1219,12 @@
   
   * 地址：https://github.com/InternLM/tutorial
   * 简介：该课程由上海人工智能实验室重磅推出。课程包括大模型微调、部署与评测全链路，目的是为广大开发者搭建大模型学习和实践开发的平台。
+
+* SoloAIGC AI Workflows（中文 AI 与模型 API 实战路径与模板库）：
+  
+  * 地址：https://github.com/simonsxxs/soloaigc-ai-workflows
+    ![](https://img.shields.io/github/stars/simonsxxs/soloaigc-ai-workflows.svg)
+  * 简介：MIT 开源的中文 AI 实操路径与工程模板库，包含 6 条项目制学习路径（大模型 API 工程接入、Vibe Coding、个人智能体、AI 短剧与商拍等）、58 篇免费中文分步教程索引，以及可直接运行的 Python 生产级大模型 API 客户端（Pydantic v2 校验、分级退避重试、预算熔断与幂等账本）和可复用验收清单。
   
   ### 8. <a name='相关仓库'></a>相关仓库
 
